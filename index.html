@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini-UI · Reaktionen sichtbar machen</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:,">
+</head>
+
+<body>
+  <main class="wrap">
+    <section class="card" aria-labelledby="title">
+      <header class="header">
+        <h1 id="title">Kontaktformular</h1>
+        <p class="sub">Ziel: Reaktionen sichtbar machen (States + Feedback)</p>
+      </header>
+
+      <form id="form" class="form" novalidate>
+        <label class="field">
+          <span>Name</span>
+          <input id="name" name="name" type="text" placeholder="z.B. Angelika" autocomplete="name" />
+          <small class="hint" id="hint-name">Pflichtfeld</small>
+        </label>
+
+        <label class="field">
+          <span>E-Mail</span>
+          <input id="email" name="email" type="email" placeholder="name@mail.ch" autocomplete="email" />
+          <small class="hint" id="hint-email">Pflichtfeld</small>
+        </label>
+
+        <label class="field">
+          <span>Nachricht</span>
+          <textarea id="msg" name="msg" rows="4" placeholder="Kurz schreiben…"></textarea>
+          <small class="hint" id="hint-msg">Mindestens 10 Zeichen</small>
+        </label>
+
+        <div class="actions">
+          <button id="sendBtn" class="btn" type="submit">
+            <span class="btn__label">Senden</span>
+            <span class="btn__spinner" aria-hidden="true"></span>
+          </button>
+
+          <button id="resetBtn" class="btn btn--ghost" type="button">
+            Reset
+          </button>
+        </div>
+
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+      </form>
+
+      <footer class="footer">
+        <p class="tiny">
+          Tipp: Fokus mit <kbd>Tab</kbd> testen. Hover ist nicht alles.
+        </p>
+      </footer>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
