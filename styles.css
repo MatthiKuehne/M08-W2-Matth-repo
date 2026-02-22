@@ -2,8 +2,8 @@
 :root{
   /* Lernende dürfen hier ändern (nur diese 6 Zeilen reichen) */
   --accent: #3b82f6;    /* Akzentfarbe */
-  --ok: #16a34a;        /* Erfolg (OK) */
-  --bad: #dc2626;       /* Fehler (Error) */
+  --ok: #ffff0031;        /* Erfolg (OK) */
+  --bad: blue;       /* Fehler (Error) */
   --bg: #0b1220;        /* Hintergrund */
   --card: #111a2b;      /* Kartenfläche */
   --text: #e5e7eb;      /* Haupttext */
@@ -33,7 +33,8 @@ body{
 }
 
 .card{
-  width: min(560px, 100%);
+  min-width: 560px;
+  max-width: 100%;
   background: color-mix(in srgb, var(--card) 90%, black 10%);
   border: 1px solid rgba(255,255,255,.08);
   border-radius: var(--r);

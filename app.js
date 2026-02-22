@@ -44,7 +44,8 @@ form.addEventListener("submit", (e) => {
 
     if (!v.ok) {
       setLoading(false);
-      setStatus("bad", "❌ " + v.msg, true);
+      //setStatus("bad", "❌ " + v.msg, true);
+      setStatus("bad", "X " + v.msg, true);
       return;
     }
 
@@ -58,13 +59,13 @@ form.addEventListener("submit", (e) => {
         setStatus("ok", "✅ Gesendet. Danke!");
         form.reset();
       } else {
-        setStatus("bad", "⚠️ Serverfehler. Bitte später erneut versuchen.", true);
+        setStatus("bad", "⚠️ Serverfehler (Simulation!). Bitte später erneut versuchen.", true);
       }
 
       setLoading(false);
     }, 1500);
 
-  }, 800); // <- Unterricht: 300–500ms ist perfekt sichtbar
+  }, 1000); // <- Unterricht: 300–500ms ist perfekt sichtbar
 });
 
 resetBtn.addEventListener("click", () => {
