@@ -1,9 +1,9 @@
 /* ====== Basis ====== */
 :root{
   /* Lernende dürfen hier ändern (nur diese 6 Zeilen reichen) */
-  --accent: #3b82f6;    /* Akzentfarbe */
+  --accent: #fcfcfc;    /* Akzentfarbe */
   --ok: #ffff0031;        /* Erfolg (OK) */
-  --bad: blue;       /* Fehler (Error) */
+  --bad: rgb(255, 0, 0);       /* Fehler (Error) */
   --bg: #0b1220;        /* Hintergrund */
   --card: #111a2b;      /* Kartenfläche */
   --text: #e5e7eb;      /* Haupttext */
@@ -66,9 +66,9 @@ input, textarea{
 }
 
 input:focus, textarea:focus{
-  border-color: var(--ring);
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--ring) 25%, transparent);
-  transform: translateY(-1px);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 25%, transparent);
+  transform: translateY(-2px);
 }
 
 .hint{
@@ -128,9 +128,8 @@ input:focus, textarea:focus{
 /* Disabled-State */
 .btn:disabled{
   cursor: not-allowed;
-  opacity: .55;
+  opacity: .6;
   transform: none;
-  box-shadow: none;
 }
 
 /* ====== Loading-State (wird per JS gesetzt) ====== */
@@ -178,15 +177,15 @@ input:focus, textarea:focus{
 }
 
 .status.is-bad{
-  border-color: color-mix(in srgb, var(--bad) 60%, white 10%);
-  background: color-mix(in srgb, var(--bad) 12%, transparent);
-  color: color-mix(in srgb, var(--bad) 70%, white 30%);
-  transform: translateY(-1px);
+  border-color: var(--bad);
+  background: color-mix(in srgb, var(--bad) 15%, transparent);
+  color: white;
+  transform: translateY(-2px);
 }
 
 /* Optional: „Wackeln“ bei Fehler (kann man an-/abschalten) */
 .status.shake{
-  animation: shake 240ms var(--ease) 1;
+  animation: shake 200ms var(--ease);
 }
 
 @keyframes shake{
